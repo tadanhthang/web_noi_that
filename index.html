@@ -315,9 +315,90 @@ header.scrolled{background:rgba(0,0,0,.92);color:#fff;backdrop-filter:blur(10px)
 @keyframes out{to{transform:translateY(-100%);visibility:hidden}}
 @media(max-width:760px){.logo img{height:36px}.hero-frame{top:17%;left:18px;padding:18px 22px}}
 @media(prefers-reduced-motion:reduce){.intro{display:none}}
+</style><style id="lux">
+:root{--cream:#050505;--sand:#0d0c0b;--ink:#f2eee7;--taupe:#9d968b;--line:#2b2620;color-scheme:dark}
+body{background:#050505}
+header.scrolled{color:#fff}
+.demo-note,.stats,footer,.menu{background:#000}
+.stats,footer{border-top:1px solid rgba(245,130,32,.35)}
+.btn{border-radius:0;letter-spacing:.14em}
+.chat,.msg.bot,.chips button{background:#121110;color:var(--ink)}
+.chips button,.chat-foot button{border-color:#f58220;color:#f58220}
+.msg.me,.slots input:checked+label,.chips button:hover{background:#f58220;border-color:#f58220;color:#000}
+select option{background:#121110}
+.lb-box{background:#0d0c0b;border:1px solid var(--line)}
+.display,.eyebrow{font-weight:300}
+.eyebrow{color:#f58220;letter-spacing:.32em}
+.eyebrow::after{content:"";display:block;width:56px;height:1px;background:#f58220;margin-top:10px}
+.wordmark,.f-word,.hero-frame{background:linear-gradient(100deg,#fff 35%,#ffb066 45%,#f58220 50%,#ffb066 55%,#fff 65%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 8s linear infinite}
+@keyframes shine{from{background-position:150% 0}to{background-position:-100% 0}}
+.hero-frame{font-weight:300}
+.hero-frame::before,.hero-frame::after{border-width:0;border-left-width:2px}.hero-frame::before{border-top-width:2px}.hero-frame::after{border-bottom-width:2px}
+.proj img,.svc img{filter:grayscale(.55) brightness(.8);transition:filter .9s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.proj:hover img,.svc:hover img{filter:none;transform:scale(1.07)}
+.proj .zoom::after,.svc .zoom::after{border-width:1px}
+#dust{position:absolute;inset:0;width:100%;height:100%;z-index:2;pointer-events:none}
+#glow{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px;border-radius:50%;background:radial-gradient(circle,rgba(245,130,32,.12),transparent 65%);pointer-events:none;z-index:45;mix-blend-mode:screen;opacity:0;transition:opacity .4s}
+.lx{opacity:0;translate:0 48px;filter:blur(8px);transition:opacity 1.1s,translate 1.1s cubic-bezier(.2,.7,.2,1),filter 1.1s}.lx.in{opacity:1;translate:0 0;filter:none}
+@media(prefers-reduced-motion:reduce){.wordmark,.f-word,.hero-frame{animation:none}#dust,#glow{display:none}}
+</style><link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style id="dd">
+:root{--gold:#d9a25f}
+h1,h2,h3,.display,.hero-frame{font-family:'Playfair Display',Georgia,serif!important;text-transform:none!important}
+.eyebrow{color:var(--gold)}.eyebrow::after{background:var(--gold)}
+.hero .wordmark{display:none}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle,rgba(0,0,0,.35),rgba(0,0,0,.8));z-index:1;pointer-events:none}
+.hero-frame{left:50%;top:50%;transform:translate(-50%,-50%);width:min(92vw,900px);text-align:center;font-weight:400}
+.hero-frame::before,.hero-frame::after{display:none}
+.hero-meta{z-index:3}
+.dd-about{text-align:center;padding:140px 24px 100px;max-width:980px;margin:auto}
+.dd-about h2{font-size:clamp(30px,4.4vw,58px);line-height:1.25;font-weight:400;margin:18px 0 28px}.dd-about em{color:var(--gold)}
+.dd-about p{color:var(--taupe);max-width:640px;margin:0 auto}
+.dd-about .dd-kicker{color:var(--gold);letter-spacing:.35em;text-transform:uppercase;font-size:12px}
+.dd-btn{display:inline-block;margin-top:40px;padding:18px 38px;border:1px solid var(--gold);color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:12px;transition:.4s}
+.dd-btn:hover{background:var(--gold);color:#000;box-shadow:0 0 40px rgba(217,162,95,.45)}
+.dd-marq,.dd-strip{overflow:hidden}.dd-marq>div,.dd-strip>div{display:flex;width:max-content;animation:dd 45s linear infinite}
+.dd-marq{border-block:1px solid var(--line);padding:22px 0;white-space:nowrap}
+.dd-marq span{font:italic 400 clamp(44px,8vw,110px) 'Playfair Display',serif;color:transparent;-webkit-text-stroke:1px var(--gold)}
+.dd-marq i{font-style:normal;color:var(--gold);align-self:center;margin:0 40px}
+.dd-strip{margin:8px 0 60px}.dd-strip>div{animation-duration:60s;animation-direction:reverse}.dd-strip:hover>div{animation-play-state:paused}
+.dd-strip img{width:min(70vw,380px);height:460px;object-fit:cover;margin-right:8px;filter:grayscale(.7) brightness(.7);transition:.6s}.dd-strip img:hover{filter:none}
+@keyframes dd{to{transform:translateX(-50%)}}
+@media(min-width:861px){header .logo{position:absolute;left:50%;transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.dd-marq>div,.dd-strip>div{animation:none}}
+</style><style id="v4">
+.v-open{position:fixed;inset:0;z-index:100;pointer-events:none}
+.v-hole{position:absolute;left:50%;top:50%;translate:-50% -50%;border:2px solid #f58220;box-shadow:0 0 0 200vmax #000}
+.v-open img{position:absolute;left:50%;top:14%;translate:-50% 0;width:min(70vw,420px)}
+.v-open small{position:absolute;bottom:8%;width:100%;text-align:center;letter-spacing:.3em;color:#f58220;text-transform:uppercase}
+.v-build{height:320vh}.v-proj{position:relative}
+.v-pin{position:sticky;top:0;height:100vh;overflow:hidden}
+.v-build img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.v-line{position:absolute;top:0;bottom:0;width:2px;background:#f58220;box-shadow:0 0 24px #f58220;left:0}
+.v-cap{position:absolute;left:6vw;bottom:8vh;padding:22px 30px;background:rgba(0,0,0,.75);border-left:2px solid #f58220}
+.v-cap h2,.v-proj h2{font-weight:400;font-size:clamp(28px,4vw,52px);line-height:1.3}.v-step{color:#f58220;letter-spacing:.25em;text-transform:uppercase}
+.v-proj .v-pin{display:flex;flex-direction:column;justify-content:center;gap:4vh}.v-proj h2{padding:0 6vw}
+.v-track{display:flex;gap:4vw;padding:0 6vw;width:max-content}
+.v-card{width:min(78vw,720px);border:0;background:none;color:inherit;padding:0;cursor:pointer;text-align:left;font-family:inherit}
+.v-card img{width:100%;height:58vh;object-fit:cover;display:block;border:1px solid var(--line);transition:border-color .5s}.v-card:hover img{border-color:#f58220}
+.v-card span{display:block;margin-top:16px;letter-spacing:.15em;text-transform:uppercase}
+.v-ph{height:58vh;background-size:cover!important;background-position:center!important;border:1px solid var(--line)}.v-card:hover .v-ph{border-color:#f58220}
+</style><style id="v6">
+.v-build{height:auto}.v-build .v-pin{position:relative;height:min(80vh,680px);min-height:420px}
+.v-build input[type=range]{-webkit-appearance:none;appearance:none;position:absolute;inset:0;width:100%;height:100%;margin:0;padding:0;border:0;background:transparent;cursor:ew-resize;touch-action:pan-y;z-index:3}
+.v-build input::-webkit-slider-thumb{-webkit-appearance:none;width:48px;height:48px;border-radius:50%;background:#f58220;border:3px solid #fff}
+.v-build input::-moz-range-thumb{width:42px;height:42px;border-radius:50%;background:#f58220;border:3px solid #fff}
+.v-cap{pointer-events:none;bottom:4vh}.v-proj{height:auto!important}.v-proj .v-pin{position:static;height:auto;padding:90px 0}
+.v-track{width:auto;overflow-x:auto;scrollbar-width:none;transform:none!important}
+.v-card{flex:none}.v-nav{display:flex;gap:12px;justify-content:center}.v-nav button{width:52px;height:52px;border:1px solid #f58220;background:none;color:#f58220;cursor:pointer;font-size:18px}
+</style><style id="v7">
+.v-build .v-cap{position:static;background:none;border:0;text-align:center;padding:34px 20px 70px;pointer-events:auto}
+.v-proj .v-pin{overflow:hidden}
+.v-track{overflow:visible;width:max-content;transform:translate3d(var(--x,0),0,0)!important;cursor:grab;touch-action:pan-y;user-select:none;will-change:transform}
+.v-track:active{cursor:grabbing}.v-card{will-change:transform,opacity}.v-nav{display:none}
+.v-card .v-ph{border-radius:4px;transition:border-color .6s,box-shadow .6s}.v-card:hover .v-ph{box-shadow:0 24px 70px rgba(245,130,32,.22)}
 </style></head>
 <body>
-<div class="intro" aria-hidden="true"><img src="img/logo-dk.png" alt=""></div>
 
 <div class="progress" id="prog"></div>
 <div class="demo-note">Bản mẫu website — tên công ty, số liệu, dự án, đánh giá và thông tin liên hệ đều là nội dung minh họa. Ảnh: Unsplash.</div>
@@ -363,6 +444,15 @@ header.scrolled{background:rgba(0,0,0,.92);color:#fff;backdrop-filter:blur(10px)
   </div>
   <div class="wordmark" aria-hidden="true">DK GROUP</div>
 </section>
+<section class="v-build"><div class="v-pin">
+<img src="img/photo-1497366216548-37526070297c.jpg" alt="Công trình hoàn thiện"><img class="v-draw" src="img/dk-banve.jpg" alt="Bản vẽ công trình">
+<div class="v-line"></div><div class="v-cap"><h2>Từ bản vẽ đến tổ ấm</h2><p class="v-step">01 · Thiết kế</p></div></div></section>
+<section class="v-proj"><div class="v-pin"><h2>Dự án tiêu biểu</h2><div class="v-track"></div></div></section>
+<section class="dd-about"><p class="dd-kicker">Thiết kế · Thi công · Trọn gói</p>
+<h2>Không gian sống xứng tầm.<br><em>Bạn lo công việc, chúng tôi lo tổ ấm.</em></h2>
+<p>Từ ý tưởng, bản vẽ, vật liệu đến thi công và bàn giao, DK Group đồng hành trong từng chi tiết.</p>
+<a class="dd-btn" href="#dd-end">Bắt đầu dự án của bạn</a></section>
+
 
 <!-- PHILOSOPHY -->
 <section class="section" id="ve-chung-toi">
@@ -513,6 +603,7 @@ header.scrolled{background:rgba(0,0,0,.92);color:#fff;backdrop-filter:blur(10px)
   </div>
 </section>
 
+<span id="dd-end"></span>
 <footer>
   <div class="container">
     <div class="f-grid">
@@ -710,6 +801,84 @@ $('form').addEventListener('submit',e=>{
   $('ok').textContent=`✓ Cảm ơn ${$('name').value}! `+(date?`Lịch ${$('mode').value.toLowerCase()} ngày ${date}, ${slot} đã được ghi nhận. `:'')+'Chúng tôi sẽ gọi xác nhận trong 30 phút.';
   $('ok').style.display='block';e.target.reset();
 });
+</script>
+<div id="glow" aria-hidden="true"></div>
+<script>
+(()=>{
+if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+const g=document.getElementById('glow');
+addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;g.style.opacity=1;g.style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+const io=new IntersectionObserver(a=>a.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}}),{threshold:.1});
+document.querySelectorAll('section h2,.eyebrow,.proj,.svc,.stats-grid>*').forEach(e=>{e.classList.add('lx');io.observe(e)});
+const h=document.querySelector('.hero');if(!h)return;
+const c=document.createElement('canvas');c.id='dust';h.appendChild(c);const x=c.getContext('2d');
+const p=Array.from({length:60},()=>({x:Math.random(),y:Math.random(),r:Math.random()*1.6+.4,v:Math.random()*.0007+.0002}));
+(function f(t){if(c.width!==c.clientWidth||c.height!==c.clientHeight){c.width=c.clientWidth;c.height=c.clientHeight}
+x.clearRect(0,0,c.width,c.height);
+for(const d of p){d.y-=d.v;if(d.y<0)d.y=1;x.fillStyle=`rgba(255,180,100,${.25+.35*Math.sin(t/900+d.x*20)**2})`;x.beginPath();x.arc(d.x*c.width,d.y*c.height,d.r,0,7);x.fill()}
+requestAnimationFrame(f)})(0);
+})();
+</script>
+<script>
+(()=>{
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cl=v=>Math.max(0,Math.min(1,v));
+const track=document.querySelector('.v-track'),proj=document.querySelector('.v-proj');
+const list=[...document.querySelectorAll('.proj')].sort((x,y)=>x.dataset.i-y.dataset.i);
+list.forEach(p=>{const c=document.createElement('button');c.className='v-card';
+const ph=document.createElement('div');ph.className='v-ph';ph.style.cssText=p.querySelector('.ph').style.cssText;
+const t=document.createElement('span');t.textContent=p.querySelector('h3').textContent;
+c.append(ph,t);c.onclick=()=>p.click();track.append(c)});
+if(list.length){const old=document.querySelector('.proj-cols').closest('section');old.style.display='none';
+proj.id=old.id;old.removeAttribute('id')}
+if(!track.children.length)proj.remove();
+let open;
+if(!calm&&scrollY<10){open=document.createElement('div');open.className='v-open';
+open.innerHTML='<div class="v-hole"></div><img src="img/logo-dk.png" alt=""><small>Cuộn để khám phá</small>';document.body.append(open)}
+const b=document.querySelector('.v-build'),draw=b.querySelector('.v-draw'),line=b.querySelector('.v-line'),step=b.querySelector('.v-step');
+function run(){
+if(open){const k=cl(scrollY/(innerHeight*.8)),h=open.firstChild;
+h.style.width=(30+k*75)+'vw';h.style.height=(26+k*80)+'vh';open.style.opacity=cl((1-k)*3);
+open.querySelector('img').style.opacity=cl(1-k*2.5);open.style.visibility=k>=1?'hidden':'visible'}
+}
+addEventListener('scroll',run,{passive:true});addEventListener('resize',run);run();
+const rg=document.createElement('input');rg.type='range';rg.min=0;rg.max=100;rg.value=50;rg.step=.1;rg.setAttribute('aria-label','Kéo để so sánh bản vẽ và ảnh thật');
+const set=()=>{const v=+rg.value;draw.style.clipPath=`inset(0 0 0 ${v}%)`;line.style.left=v+'%';step.textContent='← Kéo để so sánh →'};
+rg.oninput=set;b.querySelector('.v-pin').append(rg);b.append(b.querySelector('.v-cap'));step.remove();set();
+if(proj.isConnected){const cards=[...track.children];
+cards.forEach(c=>{const d=c.cloneNode(true);d.onclick=c.onclick;d.tabIndex=-1;track.append(d)});
+let x=0,shown=0,speed=1,down=null,moved=0,hover=false,last=performance.now();
+track.onpointerdown=ev=>{down=ev.clientX;moved=0};
+addEventListener('pointermove',ev=>{if(down===null)return;const d=ev.clientX-down;down=ev.clientX;moved+=Math.abs(d);x-=d});
+['pointerup','pointercancel'].forEach(n=>addEventListener(n,()=>down=null));
+track.addEventListener('click',ev=>{if(moved>8){ev.stopPropagation();ev.preventDefault()}},true);
+track.onpointerenter=ev=>hover=ev.pointerType==='mouse';track.onpointerleave=()=>hover=false;
+(function auto(t){const dt=Math.max(0,Math.min(50,t-last));last=t;
+speed+=((down!==null?0:hover?.25:1)-speed)*.04;x+=dt*.06*speed;
+shown+=(x-shown)*(1-Math.exp(-dt/220));
+const all=track.children,half=all[cards.length].offsetLeft-all[0].offsetLeft;
+if(half){const m=((shown%half)+half)%half;track.style.setProperty('--x',-m+'px');
+for(const c of all){const r=c.getBoundingClientRect(),k=Math.min(1,Math.abs(r.left+r.width/2-innerWidth/2)/innerWidth);
+c.style.transform=`scale(${1-k*.14})`;c.style.opacity=1-k*.55}}
+requestAnimationFrame(auto)})(last)}
+})();
+</script>
+<style>.v5{display:grid;grid-template-columns:1fr 1fr;gap:6vw;align-items:center;max-width:1200px;margin:auto;padding:120px 24px}
+.v5 img{width:100%;height:560px;object-fit:cover;border:1px solid #f58220}.v5 h2{font-weight:400;font-size:clamp(28px,3.6vw,48px);line-height:1.3;margin-bottom:24px}.v5 p{color:var(--taupe)}
+@media(max-width:860px){.v5{grid-template-columns:1fr}.v5 img{height:360px}}</style>
+<script>
+(()=>{
+const q=x=>document.querySelector(x),contact=q('.contact'),proj=q('.v-proj'),build=q('.v-build'),marq=q('.dd-about');
+if(!contact||!proj)return;
+const about=document.createElement('section');about.className='v5';
+about.innerHTML='<img src="img/logo-dk.png" alt=""><div><p class="eyebrow">Về chúng tôi</p><h2>Một đầu mối cho cả xây dựng và nội thất</h2><p>DK Group lo trọn quy trình: tư vấn, thiết kế, thi công và hoàn thiện nội thất. Bạn chỉ cần duyệt từng bước.</p><a class="dd-btn" href="#dd-end">Đặt lịch tư vấn</a></div>';
+about.querySelector('img').src=q('.v-build img').getAttribute('src');
+marq.after(about,build,contact,proj);
+const keep=new Set([q('.hero'),q('.dd-about'),about,build,contact,proj]);
+document.querySelectorAll('section').forEach(e=>{if(!keep.has(e)&&!e.closest('.contact,.v-proj')){e.style.display='none';
+if(e.id)document.querySelectorAll('a[href="#'+e.id+'"]').forEach(a=>a.style.display='none')}});
+contact.before(q('#dd-end')||'');
+dispatchEvent(new Event('resize'));
+})();
 </script>
 </body>
 </html>
